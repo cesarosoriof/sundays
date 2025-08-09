@@ -1,0 +1,430 @@
+<mjml lang="fr">
+  <mj-head>
+    <mj-title>Balto</mj-title>
+    <mj-font name="Inter" href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" />
+    <mj-font name="Libre Baskerville" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" />
+
+    <mj-style>
+      .link {
+      color: #fcfcfc !important;
+      text-decoration: none !important;
+      }
+
+      .radius-top table {
+      border-top-left-radius: 20px !important;
+      border-top-right-radius: 20px !important;
+      }
+
+      /* habilitar border radius */
+      table,
+      td {
+      border-collapse: separate;
+      }
+
+      .show-mobile { /* Ocultar elementos para movil en la version desktop */
+      display:none !important;
+      overflow:hidden !important;
+      float:left !important;
+      width:0px !important;
+      max-height:0px !important;
+      max-width:0px !important;
+      line-height:0px !important;
+      visibility:hidden !important;
+      }
+
+      @media (max-width: 480px) {
+      .section > table > tbody > tr > td {
+      padding-right: 20px !important;
+      padding-left: 20px !important;
+      }
+
+      .section-t {
+      padding-right: 20px !important;
+      padding-left: 20px !important;
+      }
+
+      .fs-12 >div {
+      font-size:12px !important;
+      line-height:1.5 !important;
+      }
+
+      .fs-12 {
+      font-size:12px !important;
+      line-height:1.16 !important;
+      }
+
+      .fs-14 >div {
+      font-size:14px !important;
+      line-height:2 !important;
+      }
+
+      .fs-14 a {
+      font-size:14px !important;
+      line-height:1.16 !important;
+      }
+
+      .fs-12 a {
+      font-size:12px !important;
+      line-height:1.16 !important;
+      }
+
+      .fs-16 >div {
+      font-size:16px !important;
+      line-height:1.5 !important;
+      }
+
+      .fs-14 {
+      font-size:14px !important;
+      line-height:1.5 !important;
+      }
+
+      .fs-14 >div {
+      font-size:14px !important;
+      line-height:1.5 !important;
+      }
+
+      .fs-18 >div {
+      font-size:18px !important;
+      line-height:1.5 !important;
+      }
+
+      .fs-22 >div {
+      font-size:22px !important;
+      line-height:1.2 !important;
+      }
+
+      .pb-20 > table > tbody > tr > td {
+      padding-bottom:20px !important;
+      }
+
+      .pl-0 {
+      padding-left:0px !important;
+      }
+
+      .w-30{
+      width:30% !important;
+      }
+
+      .w-70{
+      width:70% !important;
+      }
+
+      .mobile-only {
+      display: block !important;
+      }
+      .desktop-only {
+      display: none !important;
+      }
+
+      .mobile-radius-img img {
+      border-radius: 8px 8px 0px 0px !important;
+      }
+
+      .hide-mobile {
+      display: none !important; /* Ocultar elementos en movil */
+      }
+
+      .show-mobile { /* Mostrar elementos en movil */
+      display:block !important; width: auto !important; overflow: visible !important; float: none !important; max-height:inherit !important; max-width:inherit !important; line-height: auto !important; margin-top:0px !important; visibility:inherit !important;
+      }
+
+      .no-br br {
+      display:none !important;
+      }
+      }
+    </mj-style>
+
+  </mj-head>
+
+
+  <mj-body width="600px" background-color="#F5f5f5">
+
+    <!-- 1st BLOCK HEADER-->
+    <mj-section background-color="#ffffff" padding="0px 0px">
+      <mj-column width="100%">
+        <mj-image href="https://www.balto.fr" src="https://d3k81ch9hvuctc.cloudfront.net/company/J4NWSe/images/e2394fe5-db0c-4a49-8afb-658e29dc9b87.png" alt="Les Max'Infos - Balto Newsletter header" padding="0px 0 0 0" />
+      </mj-column>
+    </mj-section>
+    <!--/ 1st BLOCK HEADER -->
+
+    <!-- 2nd BLOCK Title - Dr. Velmer - Time to lecture -->
+    <mj-section background-color="#ffffff" padding="0px 0px">
+      <mj-column width="100%">
+        <mj-text css-class="fs-22 no-br section-t" font-family="Libre Baskerville,  Constantia, Book Antiqua, serif;" padding="20px 0px 0px" color="#333333" font-size="40px" line-height="46px" font-weight="400" align="center">
+          L'eau, cette alliée <br /><strong><i>sous-estimée de votre chien</i></strong>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <mj-section css-class="section" padding="0px 30px 0px 30px" background-color="#ffffff">
+      <mj-group>
+        <mj-column css-class="w-70" width="60%" vertical-align="middle">
+          <mj-social font-size="30px" icon-size="26px" mode="horizontal" align="left" padding="30px 0px">
+            <mj-social-element src="https://d3k81ch9hvuctc.cloudfront.net/company/J4NWSe/images/61f41630-87d1-4a66-9214-52ef8ec9ecd1.png" alt="Dr. Delmer, vétérinaire" padding="0px 10px" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" color="#333333" font-size="12px" line-height="16px" font-weight="400">Écrit par le Dr. Marine Delmer, vétérinaire
+            </mj-social-element>
+          </mj-social>
+        </mj-column>
+
+        <mj-column css-class="w-30" width="40%" vertical-align="middle">
+          <mj-image alt="4 min de lecture - Balto Newsletter" src="https://d3k81ch9hvuctc.cloudfront.net/company/J4NWSe/images/63de41f3-faf2-40ac-91f7-b2602ebb011e.png" align="left" width="100px" padding="0px 0 0 6px" />
+        </mj-column>
+      </mj-group>
+    </mj-section>
+    <!--/ 2nd BLOCK Title -Dr. Velmer - Time to lecture -->
+
+    <!--  3rd BLOCK -->
+    <mj-section css-class="section" background-color="#ffffff" padding="0px 30px 30px 30px">
+      <mj-column width="100%">
+        <mj-image alt="Lien entre la santé mentale des chiens et leur qualité de vie - Balto Newsletter " src="https://d3k81ch9hvuctc.cloudfront.net/company/J4NWSe/images/fc8c9a63-ea6a-49a3-9fa6-f7aa6ce3ec30.png" padding="0px 0 0 0" />
+
+        <mj-text css-class="fs-14" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" padding="20px 0px 0px" color="#333333" font-size="18px" line-height="24px" font-weight="400" align="left">
+          L’eau. Si simple. Si essentielle. Si vitale.<br /><br />
+          C’est un geste banal qu’on fait tous les jours sans vraiment y <span style="white-space: nowrap;">penser<span style="display:inline-block; width:0.3em;"></span>:</span> remplir la gamelle d’eau. Et pourtant, c’est d’une importance capitale. Car l’eau est un <span style="text-decoration:underline; text-decoration-color:#B9F5D6;text-decoration-thickness:2px"><mark style="background-color: #B9F5D6;">des piliers de la santé de votre chien.</mark></span><br /><br />
+          On ne se rend même pas compte à quel point elle peut être vitale. Alors, nous allons accorder notre édition de la semaine à ce liquide cristallin.
+        </mj-text>
+
+        <mj-divider border-width="1px" border-style="dashed" border-color="#018B6B" padding="30px 0px" />
+
+        <mj-text css-class="fs-22" font-family="Libre Baskerville,  Constantia, Book Antiqua, serif;" padding="0px 0px" color="#333333" font-size="30px" line-height="38px" font-weight="400" align="left">
+          💧 Pourquoi est-ce si <strong><i><span style="white-space: nowrap;">important<span style="display:inline-block; width:0.3em;"></span>?</span></i></strong>
+        </mj-text>
+
+        <mj-image alt="Pourquoi le bien-être mentalest essentiel - Balto Newsletter " src="https://d3k81ch9hvuctc.cloudfront.net/company/J4NWSe/images/c563a789-8ef4-4a99-9785-3f3f6a0ec333.png" padding="20px 0 0 0" />
+
+        <mj-text css-class="fs-14" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" padding="20px 0px 0px" color="#333333" font-size="18px" line-height="24px" font-weight="400" align="left">
+
+
+          Vous le savez, l’eau est la <span style="text-decoration:underline; text-decoration-color:#B9F5D6;text-decoration-thickness:2px"><mark style="background-color: #B9F5D6;">molécule la plus présente dans le corps.</mark></span> C’est valable bien sûr aussi pour nos animaux de compagnie.<br /><br />
+
+          On estime qu’un <strong>chien de 20 kg a environ 12 L d’eau</strong> dans le corps (soit 12 kg).<br /><br />
+          Mais là où le jeune aura un corps composé à 70-80% d’eau, chez le chien âgé cela ne représente que 50-55%. Cela s’explique majoritairement par la perte de muscle et le gain de gras (moins hydraté).<br /><br />
+          <strong>Mais pourquoi autant d’eau dans le corps <span style="white-space: nowrap;">finalement<span style="display:inline-block; width:0.3em;"></span>?</span></strong><br /><br />
+          Simplement parce que <span style="text-decoration:underline; text-decoration-color:#B9F5D6;text-decoration-thickness:2px"><mark style="background-color: #B9F5D6;">l’eau participe à toutes les fonctions.</mark></span> Elle assure l’intégrité des cellules, des membranes cellulaires bien solides et un fonctionnement optimal.<br /><br />
+          On la retrouve partout : dans la fluidité des articulations, dans la réparation des muscles après effort, dans la protection du cerveau contre la dégénérescence cognitive… Bref, dans TOUTES les cellules du corps.<br /><br />
+          Et c’est parce qu’elle est essentielle que l’organisme a mis en place plusieurs mécanismes pour lutter contre sa perte.
+        </mj-text>
+
+        <mj-divider border-width="1px" border-style="dashed" border-color="#018B6B" padding="30px 0px" />
+
+        <mj-text css-class="fs-22" font-family="Libre Baskerville,  Constantia, Book Antiqua, serif;" padding="0px 0px 0px" color="#333333" font-size="30px" line-height="38px" font-weight="400" align="left">
+          😶‍🌫️ Une déshydratation <strong><i>parfois bien silencieuse</i></strong>
+        </mj-text>
+
+        <mj-image alt="Une déshydratation parfois bien silencieuse - Balto Newsletter " src="https://d3k81ch9hvuctc.cloudfront.net/company/J4NWSe/images/ba4d7750-f433-40b2-90a3-149740f06a2a.png" padding="20px 0 0 0" />
+
+        <mj-text css-class="fs-14" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" padding="20px 0px 0px" color="#333333" font-size="18px" line-height="24px" font-weight="400" align="left">
+
+          Dans le corps, l’eau est répartie en deux <span style="white-space: nowrap;">compartiments<span style="display:inline-block; width:0.3em;"></span>:</span> l’intracellulaire (2/3) et l’extracellulaire (1/3).<br /><br />
+          Lorsque le chien a soif, souvent c’est pour pallier une déshydratation extracellulaire. Mais si la déshydratation se poursuit alors, l’<strong>eau sort des cellules</strong> pour combler le manque. Et là, on court à la <strong>catastrophe.</strong><br /><br />
+
+          Car une cellule déshydratée c’est une cellule qui devient incapable de fonctionner, de se protéger. L’ADN finit par s’abîmer et cela entraîne la mort de la cellule.<br /><br />
+
+          Et <span style="text-decoration:underline; text-decoration-color:#B9F5D6;text-decoration-thickness:2px"><mark style="background-color: #B9F5D6;">les premiers organes à défaillir sont les reins</mark></span>. Et ils sont particulièrement fragiles chez nos chiens (et chats).<br /><br />
+
+          Malheureusement, cette déshydratation ne se voit pas. Alors, on comprend qu’il est important de s’assurer de la bonne hydratation de nos <span style="white-space: nowrap;">loulous<span style="display:inline-block; width:0.3em;"></span>!</span><br /><br />
+
+          Mais à ce propos, <strong>quels sont leurs <span style="white-space: nowrap;">besoins<span style="display:inline-block; width:0.3em;"></span>?</span></strong><br /><br />
+
+          On estime que les besoins d’un chien sont de <span style="text-decoration:underline; text-decoration-color:#B9F5D6;text-decoration-thickness:2px"><mark style="background-color: #B9F5D6;">50 mL/kg/jour</mark></span> (soit 2L par jour pour un chien de 40 kg). Si votre chien boit entre 50 et 100 mL/kg/jour, on lui accorde le bénéfice du doute. Mais si votre chien boit plus de 100 mL/kg/jour, alors nous vous conseillons d’aller consulter votre vétérinaire.
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <!--/  3rd BLOCK -->
+
+    <!--  4th BLOCK -->
+    <mj-section css-class="section" padding="0px 30px 20px 30px" background-color="#ffffff">
+      <mj-column width="100%" background-color="#F5FEFD" border="2px solid #008767" border-radius="14px" padding="0 14px">
+        <mj-text css-class="fs-14" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" padding="20px 10px" color="#333333" font-size="18px" line-height="24px" font-weight="400" align="center">
+          🧐 <strong>Anecdote du jour :</strong><br />
+
+          Chez le chien âgé, les mécanismes de l’eau sont moins efficaces. Non seulement le chien est plus déshydraté mais il a aussi moins soif étonnamment. Et finalement c’est leur état de santé qui se dégrade… Veillons bien à l’hydratation de nos mamies et papis chiens !
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <!--/  4th BLOCK -->
+
+    <!--  5th BLOCK -->
+    <mj-section css-class="section" background-color="#ffffff" padding="0px 30px 30px 30px">
+      <mj-column width="100%">
+        <mj-divider border-width="1px" border-style="dashed" border-color="#018B6B" padding="30px 0px" />
+        <mj-text css-class="fs-22 no-br" font-family="Libre Baskerville,  Constantia, Book Antiqua, serif;" padding="0px 0px 0px" color="#333333" font-size="30px" line-height="38px" font-weight="400" align="left">
+          😎 Nos astuces de<br /><strong><i> pro pour un chien hydraté </i></strong>
+        </mj-text>
+
+        <mj-image alt="Nos astuces de pro pour un chien hydraté - Balto Newsletter " src="https://d3k81ch9hvuctc.cloudfront.net/company/J4NWSe/images/55db304d-9c8f-4b2e-98e9-29d741248514.png" padding="20px 0 0 0" />
+
+        <mj-text css-class="fs-14" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" padding="20px 0px 20px" color="#333333" font-size="18px" line-height="24px" font-weight="400" align="left">
+          Que votre chien soit jeune ou âgé et donc ne comble pas forcément ses besoins, il y a une chose <span style="white-space: nowrap;">immuable<span style="display:inline-block; width:0.3em;"></span>:</span> <span style="text-decoration:underline; text-decoration-color:#B9F5D6;text-decoration-thickness:2px"><mark style="background-color: #B9F5D6;">vous ne pourrez jamais forcer votre chien à boire.</mark></span><br /><br />
+          Alors il faut ruser… Voici quelques conseils pour favoriser son <span style="white-space: nowrap;">hydratation<span style="display:inline-block; width:0.3em;"></span>:</span>
+        </mj-text>
+
+
+
+        <mj-social font-size="18px" icon-size="20px" mode="vertical" align="left" padding="0px 0px ">
+          <mj-social-element src="https://d3k81ch9hvuctc.cloudfront.net/company/J4NWSe/images/3445c52b-9edd-448c-b172-c4f5e80e84f3.png" padding="6px 10px 0px 0px" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" color="#333333" font-size="18px" line-height="22px" font-weight="400" vertical-align="top">
+
+            <span class="fs-14">
+              Laissez une <strong>gamelle d’eau fraîche et propre à disposition</strong><br />❗ Les réservoirs sont intéressants pour nous, mais ils sont le nid de bactéries. Votre chien ayant un meilleur odorat que vous peut moins boire à cause de cela. <strong>Privilégiez un bol</strong>, même si cela signifie le remplir plus souvent.</span>
+          </mj-social-element>
+
+
+          <mj-social-element src="https://d3k81ch9hvuctc.cloudfront.net/company/J4NWSe/images/da71c4a4-ae72-472b-a087-e983098578de.png" padding="6px 10px 0px 0px" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" color="#333333" font-size="18px" line-height="22px" font-weight="400" vertical-align="top">
+
+            <span class="fs-14">Investir dans une <strong>fontaine :</strong> certains chiens sont stimulés par le mouvement</span>
+          </mj-social-element>
+
+          <mj-social-element src="https://d3k81ch9hvuctc.cloudfront.net/company/J4NWSe/images/3445c52b-9edd-448c-b172-c4f5e80e84f3.png" padding="6px 10px 0px 0px" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" color="#333333" font-size="18px" line-height="22px" font-weight="400" vertical-align="top">
+
+            <span class="fs-14">
+              Si votre chien mange des <strong>croquettes, humidifiez-les</strong> 20 minutes avant le repas avec de l’eau tiède (sans faire une soupe)</span>
+          </mj-social-element>
+
+
+          <mj-social-element src="https://d3k81ch9hvuctc.cloudfront.net/company/J4NWSe/images/da71c4a4-ae72-472b-a087-e983098578de.png" padding="0px 10px 0px 0px" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" color="#333333" font-size="18px" line-height="22px" font-weight="400" vertical-align="top"><span class="fs-14">
+              Pour les chiens âgés, vous pouvez mélanger <strong>un peu pâtée </strong> et croquettes pour booster la boisson (mais attention au <span style="white-space: nowrap;">poids<span style="display:inline-block; width:0.3em;"></span>!)</span></span>
+          </mj-social-element>
+
+          <mj-social-element src="https://d3k81ch9hvuctc.cloudfront.net/company/J4NWSe/images/3445c52b-9edd-448c-b172-c4f5e80e84f3.png" padding="0px 10px 0px 0px" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" color="#333333" font-size="18px" line-height="22px" font-weight="400" vertical-align="top"><span class="fs-14">Vous pouvez aussi ajouter des <strong>courgettes</strong> aux croquettes, si votre chien est vorace, vous comblerez son appétit facilement avec et c’est un légume très riche en eau et pauvre en énergie ! Parfait pour garder la ligne tout en étant <span style="white-space: nowrap;">hydraté<span style="display:inline-block; width:0.3em;"></span>!</span></span>
+          </mj-social-element>
+
+          <mj-social-element src="https://d3k81ch9hvuctc.cloudfront.net/company/J4NWSe/images/da71c4a4-ae72-472b-a087-e983098578de.png" padding="0px 10px 0px 0px" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" color="#333333" font-size="18px" line-height="22px" font-weight="400" vertical-align="top"><span class="fs-14">
+              Et en été, donnez de la <strong>pastèque !</strong> Ce fruit est plein d’eau et très peu de sucre (à l’inverse du melon). Mais pensez à retirer les pépins.</span>
+          </mj-social-element>
+        </mj-social>
+
+        <mj-text css-class="fs-14" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" padding="20px 0px 0px" color="#333333" font-size="18px" line-height="24px" font-weight="400" align="left">
+          Et <strong>mon dernier conseil</strong> est le <span style="white-space: nowrap;">suivant<span style="display:inline-block; width:0.3em;"></span>:</span></span>
+          <span style="text-decoration:underline; text-decoration-color:#B9F5D6;text-decoration-thickness:2px"><mark style="background-color: #B9F5D6;">n’optez pas pour une gamelle anti-éclaboussure</mark></span>. Pour boire, le chien doit entrer sa langue dans l’eau. Or ces gamelles c’est comme si on donnait de l’eau goutte par goutte à un assoiffé, car la langue ne peut pas plonger dans l’eau. Mettez un torchon ou un tapis sous la gamelle si votre chien en met partout. Mais <span style="white-space: nowrap;">rappelez-vous<span style="display:inline-block; width:0.3em;"></span>:</span> <span style="text-decoration:underline; text-decoration-color:#B9F5D6;text-decoration-thickness:2px"><mark style="background-color: #B9F5D6;">l’accès à l’eau doit être facile.</mark></span>
+        </mj-text>
+        <mj-image alt="Une déshydratation parfois bien silencieuse - Balto Newsletter" src="https://d3k81ch9hvuctc.cloudfront.net/company/J4NWSe/images/474ebf30-8327-4321-a6c9-3c4e40a614a5.png" padding="20px 0 0 0" />
+
+        <mj-text css-class="fs-14" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" padding="20px 0px 0px" color="#333333" font-size="18px" line-height="24px" font-weight="400" align="left">
+
+          Alors finalement, vous voyez, l’eau est très importante. Et un bol propre d’eau fraîche c’est un grand pas vers un chien en bonne <span style="white-space: nowrap;">santé<span style="display:inline-block; width:0.3em;"></span>!</span><br /><br />
+          Et pour limiter les pertes d’eau par la peau, ce qui cause des démangeaisons, vous pouvez aussi l’aider avec notre complément Balto Démangeaisons.
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <!--/  5th BLOCK -->
+
+    <!-- Démangeaisons SECTION  -->
+    <mj-wrapper css-class="section" background-color="#ffffff" padding="10px 40px">
+      <mj-section background-color="#ffffff" padding="0 0px 0 0" border-radius="8px">
+
+        <mj-column width="50%">
+          <mj-image css-class="mobile-radius-img" src="https://d3k81ch9hvuctc.cloudfront.net/company/J4NWSe/images/b7fe8fd4-d69b-4ed3-bd94-00ab7b984a17.jpeg" alt="Balto Démangeaisons" padding="0 0 0px 0" border-radius="8px 0 0px 8px" fluid-on-mobile="true" />
+        </mj-column>
+
+        <mj-column width="50%">
+          <mj-text css-class="fs-16 no-br pt-10 pl-0" font-family="Libre Baskerville,  Constantia, Book Antiqua, serif;" padding="20px 0px 0px 12px" color="#333333" font-size="20px" line-height="26px" font-weight="400" align="left">Complément<br />
+            <strong><i>Démangeaisons</i></strong>
+          </mj-text>
+
+          <mj-text css-class="fs-12 pt-0 pl-0" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" padding="10px 20px 0px 12px" color="#868686" font-size="16px" line-height="24px" font-weight="400" align="left">
+            Idéal pour lutter contre les démangeaisons et avoir une peau apaisée.</mj-text>
+
+          <mj-button css-class="btn fs-12 fs-18 pl-0" href="https://bundle.balto.fr/" border-radius="6px" border="solid #C3397B 1px" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" background-color="#ffffff" color="#C3397B" font-weight="600" padding="20px 12px" line-height="100%" font-size="18px" border-radius="3px" inner-padding="10px 20px" align="left">
+
+            En savoir plus <img src="https://d3k81ch9hvuctc.cloudfront.net/company/J4NWSe/images/0dff30b2-9c9e-46fc-b15f-67a73ee6188b.png" width="16px" valign="middle" line-height="100%" style="padding-left:8px" />
+          </mj-button>
+
+        </mj-column>
+
+      </mj-section>
+    </mj-wrapper>
+    <!--/  Démangeaisons SECTION  -->
+
+    <mj-section css-class="section" background-color="#ffffff" padding="0px 30px 30px 30px">
+      <mj-column width="100%">
+        <mj-text css-class="fs-14" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" padding="20px 0px 20px" color="#333333" font-size="18px" line-height="24px" font-weight="400" align="left">
+          Enfin pour aider à la lubrification de ses articulations et donc aider à y conserver l’eau, optez pour Balto Articulations.
+        </mj-text>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- ARTICULATIONS SECTION  -->
+    <mj-wrapper css-class="section" background-color="#ffffff" padding="10px 40px">
+      <mj-section background-color="#ffffff" padding="0 0px 0 0" border-radius="8px">
+
+        <mj-column width="50%">
+          <mj-image css-class="mobile-radius-img" src="https://d3k81ch9hvuctc.cloudfront.net/company/J4NWSe/images/506a7832-89bf-4d95-8df8-3dbfbd91ebd0.jpeg" alt="Balto Démangeaisons" padding="0 0 0px 0" border-radius="8px 0 0px 8px" fluid-on-mobile="true" />
+        </mj-column>
+
+        <mj-column width="50%">
+          <mj-text css-class="fs-16 no-br pt-10 pl-0" font-family="Libre Baskerville,  Constantia, Book Antiqua, serif;" padding="20px 0px 0px 12px" color="#333333" font-size="20px" line-height="26px" font-weight="400" align="left">Complément<br />
+            <strong><i>Articulations</i></strong>
+          </mj-text>
+
+          <mj-text css-class="fs-12 pt-0 pl-0" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" padding="10px 20px 0px 12px" color="#868686" font-size="16px" line-height="24px" font-weight="400" align="left">
+            Idéal pour lutter contre les démangeaisons et avoir une peau apaisée.</mj-text>
+
+          <mj-button css-class="btn fs-12 fs-18 pl-0" href="https://bundle.balto.fr/" border-radius="6px" border="solid #018B6B 1px" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" background-color="#ffffff" color="#018B6B" font-weight="600" padding="20px 12px" line-height="100%" font-size="18px" border-radius="3px" inner-padding="10px 20px" align="left">
+
+            En savoir plus <img src="https://d3k81ch9hvuctc.cloudfront.net/company/J4NWSe/images/d5bcfb0b-38a2-4f87-94b6-b0d3d3e421a6.png" width="16px" valign="middle" line-height="100%" style="padding-left:8px" />
+          </mj-button>
+        </mj-column>
+      </mj-section>
+    </mj-wrapper>
+    <!--/  ARTICULATIONS SECTION  -->
+
+
+    <!-- 7th BLOCK -->
+    <mj-section css-class="section" background-color="#ffffff" padding="0px 30px 30px 30px">
+      <mj-column width="100%">
+        <mj-text css-class="fs-16" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" padding="20px 0px 0px" color="#333333" font-size="18px" line-height="24px" font-weight="400" align="left">
+          Sur ce, je vous souhaite une excellente semaine et pourquoi pas quelques petites glaces maison à la pastèque avec votre <span style="white-space: nowrap;">loulou<span style="display:inline-block; width:0.3em;"></span>?</span><br /><br />
+
+          <strong>Amicalement vôtre,<br />
+            Marine de Balto </strong><br /><br />
+          <strong>Sources</strong>.
+        </mj-text>
+
+        <mj-social font-size="20px" icon-size="6px" mode="vertical" align="left" padding="0px 0px">
+          <mj-social-element src="https://d3k81ch9hvuctc.cloudfront.net/company/J4NWSe/images/a033fcfe-8bf3-4ab1-9bce-da8fb4b178ee.png" padding="0px 10px" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" color="#333333" font-size="12px" line-height="16px" font-weight="400">Guelfi G & al., The Emerging Role of Water Loss in Dog Aging., 2025
+          </mj-social-element>
+
+        </mj-social>
+      </mj-column>
+    </mj-section>
+    <!--/ 7th BLOCK  -->
+
+    <!-- BALTO New FOOTER  -->
+    <mj-section padding="30px 30px 0px 30px" background-color="#333333">
+      <mj-column width="26%" vertical-align="top">
+        <mj-image css-class="pb-20" href="https://www.balto.fr" alt="Balto logo" src="https://d3k81ch9hvuctc.cloudfront.net/company/J4NWSe/images/b6988f99-878f-46a6-ae5e-a9287fb0d280.png" width="100px" align="center" padding="0px 0 0px 0" />
+      </mj-column>
+
+      <mj-column width="31%" vertical-align="middle">
+        <mj-social font-size="30px" icon-size="26px" mode="horizontal" align="center" padding="0px 5px">
+          <mj-social-element name="Instagram" src="https://d3k81ch9hvuctc.cloudfront.net/company/J4NWSe/images/2f5923bb-79ac-471f-9a46-c7ba0641ebba.png" href="https://www.instagram.com/balto.fr" padding="0px 10px">
+
+          </mj-social-element>
+          <mj-social-element name="Facebook" src="https://d3k81ch9hvuctc.cloudfront.net/company/J4NWSe/images/4356b9aa-ce5f-42a7-9321-258716a71b28.png" href="https://facebook.com/baltofr/" padding="0px 10px">
+
+          </mj-social-element>
+          <mj-social-element name="Tiktok" href="https://www.tiktok.com/@baltoclub" src="https://d3k81ch9hvuctc.cloudfront.net/company/J4NWSe/images/46d78937-5bc1-49eb-92bf-f28094d67794.png">
+
+          </mj-social-element>
+        </mj-social>
+      </mj-column>
+    </mj-section>
+
+
+    <mj-section background-color="#333333" padding="10px 20px 20px 20px">
+      <mj-column width="100%">
+        <mj-text css-class="fs-16" font-family="Libre Baskerville,  Constantia, Book Antiqua, serif;" padding="20px 0px 0px" color="#ffffff" font-size="18px" line-height="28px" font-weight="400" align="center">
+          <strong>À vos côtés pour prendre soin d’eux 🐾</strong>
+        </mj-text>
+
+        <mj-text font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif" padding="20px 0px 0px" color="#fcfcfc" font-size="12px" line-height="23px" font-weight="400" align="center"><span class="link" style="text-decoration:none;color:#fcfcfc;">
+            Vous ne souhaitez plus recevoir nos emails? {% unsubscribe 'Cliquez ici' %} pour vous d&eacute;sinscrire.
+          </span></mj-text>
+
+
+      </mj-column>
+    </mj-section>
+    <!--/ BALTO FOOTER -->
+
+  </mj-body>
+</mjml>
